@@ -1,0 +1,6 @@
+{
+  "tech_stack": ["Python", "FastAPI", "ChromaDB"],
+  "projects": {
+    "my_project": "~/projects/my_project"
+  }
+}

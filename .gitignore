@@ -1,0 +1,27 @@
+# 环境变量
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# 运行时数据
+data/*.json
+data/*.db
+data/*.db-*
+data/skills/*.md
+data/sessions/
+data/chroma_db/
+
+# 保持目录占位
+!data/.gitkeep
+
+# IDE
+.codebuddy/
+.vscode/
+.idea/
+
+# 系统
+.DS_Store
+Thumbs.db
